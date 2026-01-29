@@ -28,21 +28,3 @@
 
 ---
 
-### 📊 GitHub 实时数据 / Stats
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_ID&show_icons=true&theme=transparent&rank_icon=github" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_ID&layout=compact&theme=transparent" />
-</p>
-
----
-
-### 🐍 贡献轨迹 / Contribution Snake
-<p align="center">
-  <img src="https://github.com/YOUR_GITHUB_ID/YOUR_GITHUB_ID/blob/output/github-contribution-grid-snake.svg" alt="Snake" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_ID&label=Profile%20views&color=0e75b6&style=flat" alt="Views" />
-</p>
